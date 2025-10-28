@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONG Platform</title>
+<meta name="description" content="Plataforma web para ONGs: projetos, voluntariado, doações e transparência.">
+<meta name="theme-color" content="#0a7cff">
+<link rel="preload" href="assets/css/style.css" as="style">
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer type="module" src="assets/js/main.js"></script>
+<script defer src="assets/js/masks.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "ONG Platform",
+  "url": "http://localhost/",
+  "sameAs": [],
+  "description": "Plataforma web para ONGs: projetos, voluntariado, doações e transparência."
+}
+</script>
+
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav aria-label="Primary">
+      <div class="brand"><span class="dot" aria-hidden="true"></span> ONG Platform</div>
+      <div class="links" role="menubar" aria-label="Main menu">
+        <a role="menuitem" href="index.html">Início</a>
+        <a role="menuitem" href="projetos.html">Projetos</a>
+        <a role="menuitem" href="cadastro.html">Cadastro</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero" aria-labelledby="titulo">
+    <h1 id="titulo">Projetos sociais em andamento</h1>
+    <p>Conheça iniciativas, oportunidades de voluntariado e como doar.</p>
+  </section>
+
+  <section aria-labelledby="lista-projetos">
+    <h2 id="lista-projetos">Lista de projetos</h2>
+    <div class="card">
+      <table aria-describedby="table-help">
+        <caption class="sr-only">Projetos e status</caption>
+        <thead>
+          <tr><th>Projeto</th><th>Categoria</th><th>Status</th><th>Meta</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Saúde na Comunidade</td><td>Saúde</td><td>Arrecadação</td><td>R$ 50.000</td></tr>
+          <tr><td>Educação para Todos</td><td>Educação</td><td>Execução</td><td>R$ 80.000</td></tr>
+          <tr><td>Verde Urbano</td><td>Meio Ambiente</td><td>Planejamento</td><td>R$ 30.000</td></tr>
+        </tbody>
+      </table>
+      <p id="table-help" class="helper">Clique em <strong>Cadastro</strong> para se voluntariar ou apoiar.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="como-doar">
+    <h2 id="como-doar">Como doar</h2>
+    <p>As doações online serão disponibilizadas nas próximas entregas. Por ora, utilize nossos canais de contato no rodapé.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <p>&copy; 2025 ONG Platform — Transparência e Impacto.</p>
+    <p>Contato: <a href="mailto:contato@ong.org">contato@ong.org</a> · (11) 99999-0000</p>
+  </div>
+</footer>
+
+<div id="live" class="sr-only" aria-live="polite"></div>
+</body>
+</html>

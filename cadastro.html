@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONG Platform</title>
+<meta name="description" content="Plataforma web para ONGs: projetos, voluntariado, doações e transparência.">
+<meta name="theme-color" content="#0a7cff">
+<link rel="preload" href="assets/css/style.css" as="style">
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer type="module" src="assets/js/main.js"></script>
+<script defer src="assets/js/masks.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "ONG Platform",
+  "url": "http://localhost/",
+  "sameAs": [],
+  "description": "Plataforma web para ONGs: projetos, voluntariado, doações e transparência."
+}
+</script>
+
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav aria-label="Primary">
+      <div class="brand"><span class="dot" aria-hidden="true"></span> ONG Platform</div>
+      <div class="links" role="menubar" aria-label="Main menu">
+        <a role="menuitem" href="index.html">Início</a>
+        <a role="menuitem" href="projetos.html">Projetos</a>
+        <a role="menuitem" href="cadastro.html">Cadastro</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero" aria-labelledby="titulo">
+    <h1 id="titulo">Cadastro de voluntário / apoiador</h1>
+    <p>Preencha seus dados para participar de projetos sociais. Campos marcados com * são obrigatórios.</p>
+  </section>
+
+  <form action="#" method="post" aria-describedby="form-help">
+    <fieldset>
+      <legend>Informações pessoais</legend>
+      <div class="input-row">
+        <div>
+          <label class="required" for="name">Nome completo</label>
+          <input id="name" name="name" type="text" required minlength="3" autocomplete="name" placeholder="Seu nome completo">
+          <p class="helper">Ex.: Maria Silva</p>
+        </div>
+        <div>
+          <label class="required" for="email">E-mail</label>
+          <input id="email" name="email" type="email" required autocomplete="email" placeholder="voce@exemplo.com">
+        </div>
+      </div>
+
+      <div class="input-row">
+        <div>
+          <label class="required" for="cpf">CPF</label>
+          <input id="cpf" name="cpf" inputmode="numeric" required placeholder="000.000.000-00"
+                 pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" aria-describedby="cpf-help">
+          <p id="cpf-help" class="helper">Formato: 000.000.000-00</p>
+        </div>
+        <div>
+          <label class="required" for="phone">Telefone</label>
+          <input id="phone" name="phone" inputmode="tel" required placeholder="(11) 90000-0000"
+                 pattern="\(\d{2}\) \d{4,5}-\d{4}" aria-describedby="phone-help">
+          <p id="phone-help" class="helper">Formato: (11) 90000-0000</p>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <div>
+          <label class="required" for="birthdate">Data de nascimento</label>
+          <input id="birthdate" name="birthdate" type="date" required>
+        </div>
+        <div>
+          <label for="role">Perfil</label>
+          <select id="role" name="role">
+            <option value="voluntario">Voluntário</option>
+            <option value="doador">Doador/Apoiador</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Endereço</legend>
+      <div class="input-row">
+        <div>
+          <label class="required" for="cep">CEP</label>
+          <input id="cep" name="cep" inputmode="numeric" required placeholder="00000-000"
+                 pattern="\d{5}-\d{3}" aria-describedby="cep-help">
+          <p id="cep-help" class="helper">Formato: 00000-000</p>
+        </div>
+        <div>
+          <label class="required" for="street">Endereço</label>
+          <input id="street" name="street" type="text" required placeholder="Rua, número, complemento">
+        </div>
+      </div>
+      <div class="input-row">
+        <div>
+          <label class="required" for="city">Cidade</label>
+          <input id="city" name="city" type="text" required>
+        </div>
+        <div>
+          <label class="required" for="state">Estado</label>
+          <select id="state" name="state" required>
+            <option value="" disabled selected>Selecione...</option>
+            <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option>
+            <option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option>
+            <option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option>
+            <option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+            <option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option>
+            <option>SE</option><option>TO</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Interesse</legend>
+      <label for="message">Conte um pouco sobre seu interesse (opcional)</label>
+      <textarea id="message" name="message" rows="4" placeholder="Quais áreas deseja apoiar? Disponibilidade de horários, habilidades..."></textarea>
+    </fieldset>
+
+    <div>
+      <button type="submit">Enviar inscrição</button>
+      <button type="reset" class="secondary">Limpar</button>
+      <p id="form-help" class="helper">A validação é nativa (HTML5). As máscaras de CPF/Telefone/CEP são aplicadas automaticamente.</p>
+    </div>
+  </form>
+</main>
+
+<footer>
+  <div class="container foot">
+    <p>&copy; 2025 ONG Platform — Transparência e Impacto.</p>
+    <p>Contato: <a href="mailto:contato@ong.org">contato@ong.org</a> · (11) 99999-0000</p>
+  </div>
+</footer>
+
+<div id="live" class="sr-only" aria-live="polite"></div>
+</body>
+</html>
